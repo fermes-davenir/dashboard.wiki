@@ -115,3 +115,8 @@ Après l’inscription, on débloque l’accès à une nouvelle page personnalis
 ### 4.1.5. Enregistrement des fiches produits
 
 L’utilisateur pourra retrouver sur cette page toutes les fiches légumes qu’il a ajouté à ses favoris, triés par ordre d’ajout.
+
+
+# Charte graphique 
+
+[Charte graphique](https://drive.google.com/file/d/0B-hWbJ2JQ022a2ctNmluSlFYYVU/view?usp=sharing)
