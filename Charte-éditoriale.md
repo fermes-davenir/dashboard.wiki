@@ -91,4 +91,33 @@ Notre équipe est composée de six personnes. Deux personnes seront chargées de
 
 Nous ferons chaque fin de mois une observation des statistiques de notre plateforme. Nous verrons le taux de fréquentation de l’application et l’évolution de la communauté des réseaux sociaux. Nous pourrons ainsi revoir nos stratégies si des failles sont repérées. Ou faire évoluer certaines options de l’application.
 
+# 4. Plan du site
 
+## 4.1 Vue d’ensemble de l'arborescence
+
+Voici l’aperçu de l’arborescence du site.
+
+IMAAAAAAAAAAAAAAGE
+
+## 4.2 Description de l’objectif de chaque rubrique
+
+### 4.2.1 Page d’accueil
+
+Sur la page d’accueil, le logo, le titre de la plateforme, un motion design en arrière plan pour guider les arrivant sur la plateforme et teaser cette dernière. Tout cela est suivi d’un bouton permettant de rentrer dans l’application, suivi d’une brève présentation du concept de la plateforme.
+On aura aussi une barre de navigation pour se connecter et accéder à son compte.
+
+### 4.2.2 Page recherche de légumes
+
+Sur cette page nous accédons à une carte de tous les légumes proposés, l’utilisateur a la possibilité d’activer des filtres, ou encore d’entrer des mots clés dans la barre de recherche pour préciser sa demande.
+
+### 4.2.3. Page de description du légume
+
+Cette page permettra de présenter le légume à travers sa description, sa photo, des astuces de culture. En bas de page on retrouvera les différents avis postés par les utilisateurs. De plus les utilisateurs pourront ajouter leur légume dans leurs culture.
+
+### 4.2.4. Mon compte
+
+Après l’inscription, on débloque l’accès à une nouvelle page personnalisée, la page mon compte avec les infos perso, mes cultures et mes fiches légumes enregistrés.
+
+### 4.2.5. Enregistrement des fiches produits
+
+L’utilisateur pourra retrouver sur cette page toutes les fiches légumes qu’il a ajouté à ses favoris, triés par ordre d’ajout.
