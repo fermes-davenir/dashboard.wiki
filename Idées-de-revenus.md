@@ -3,7 +3,7 @@ Il s’agit d’un projet à but non lucratif, développé en collaboration avec
 
 Si toutefois nous devions récolter des fonds pour couvrir des dépenses imprévues, nous pourrions récupérer une partie des fonds dressés par l’association  ou lancer un financement participatif (crowdfunding) ou encore ajouter des fonctionnalités payantes à notre application (option de paniers etc ...).
 
-# Business plan
+# Business plan / Plan de charges
 "Tableau de Bord" est un projet open source.
 Au niveau de l'hébergement, actuellement l'application est sur Heroku, n'engendre aucun coût et se trouve gratuite d'utilisation. Cependant si l'application venait à prendre de l'ampleur (si la base de données atteint les 10000 lignes) il faudrait réfléchir à un autre mode d’hébergement qu’heroku car cela coûtera plus de 75 euros au mois.  Par exemple on pourrait héberger le projet sur un VPS ou au mieux sur un serveur dédié, cela serait plus efficace et moins onéreux.
 
