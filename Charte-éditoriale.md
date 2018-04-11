@@ -117,6 +117,6 @@ Après l’inscription, on débloque l’accès à une nouvelle page personnalis
 L’utilisateur pourra retrouver sur cette page toutes les fiches légumes qu’il a ajouté à ses favoris, triés par ordre d’ajout.
 
 
-# Charte graphique 
+# 5. Charte graphique 
 
 [Charte graphique](https://drive.google.com/file/d/0B-hWbJ2JQ022a2ctNmluSlFYYVU/view?usp=sharing)
