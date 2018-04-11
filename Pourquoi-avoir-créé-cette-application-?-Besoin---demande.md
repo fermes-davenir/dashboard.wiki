@@ -22,5 +22,5 @@ Aujourd’hui l’agriculture commence à abandonner ses pratiques nocives pour 
 Les acteurs de cette transformation sont des agriculteurs où personnes novices dans le métier. Ce sont des personnes sensibles aux enjeux liés à l’agriculture chimique et désireuses d’une nourriture plus saine. 
 Dans notre cas, plus précisément, les membres de l’association ferme d’avenir sont les principaux acteurs ainsi que les propriétaires de micro-ferme ou agriculteurs en devenir.  
 
-##Motivations de notre projet
+## Motivations de notre projet
 Notre projet consiste à accompagner les néophytes dans la permaculture. En effet, de plus en plus de personnes s’intéressent et se tournent vers cette agriculture mais, lorsque l’on est pas du métier, il est parfois difficile de se lancer. Il y a un réel manque d’accompagnement pour devenir payculteur. Le moment de la plantation, le temps de pousse, le moment des récoltes, des informations  sur les fruits et légumes, des astuces pour préparer son terrain sans produit chimique …  toutes ces informations sont nécessaires et doivent être apportées aux nouveaux agriculteurs. Notre projet est donc nécessaire et permettrait un gain de temps important pour ces personnes .
