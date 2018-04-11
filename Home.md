@@ -6,7 +6,7 @@ Tableau de bord est une application visant à aider les personnes novices en per
 
 [La présentation du projet](https://github.com/fermes-davenir/dashboard/wiki/Pr%C3%A9sentation-du-projet-Tableau-de-Bord)
 
-[Le besoin et la demande et plateforme de marque](https://github.com/fermes-davenir/dashboard/wiki/Pourquoi-avoir-cr%C3%A9%C3%A9-cette-application-%3F-Besoin---demande)
+[Le besoin et la demande + plateforme de marque](https://github.com/fermes-davenir/dashboard/wiki/Pourquoi-avoir-cr%C3%A9%C3%A9-cette-application-%3F-Besoin---demande)
 
 [Road Map](https://github.com/fermes-davenir/dashboard/wiki/Road-map)
 
