@@ -10,14 +10,15 @@ Ainsi notre application minimum viable devrait pouvoir :
 * Donner des astuces sur chaque plante
 * Apporter un outil simple pour visualiser ses cultures
 
-#Analyse
-##Cible
+# Analyse
+
+## Cible
 Notre cible principale sont les payculteurs novices.
 
-##Contexte
+## Contexte
 Aujourd’hui l’agriculture commence à abandonner ses pratiques nocives pour se tourner vers une agriculture durable, biologique, écologique et respectueuse de l’environnement. Nous assistons à une transformation de l’industrie agro-alimentaire. La tendance est au manger bien manger bio.
 
-##Acteurs
+## Acteurs
 Les acteurs de cette transformation sont des agriculteurs où personnes novices dans le métier. Ce sont des personnes sensibles aux enjeux liés à l’agriculture chimique et désireuses d’une nourriture plus saine. 
 Dans notre cas, plus précisément, les membres de l’association ferme d’avenir sont les principaux acteurs ainsi que les propriétaires de micro-ferme ou agriculteurs en devenir.  
 
