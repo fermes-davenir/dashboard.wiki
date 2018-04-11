@@ -119,4 +119,4 @@ L’utilisateur pourra retrouver sur cette page toutes les fiches légumes qu’
 
 # 5. Charte graphique 
 
-[Charte graphique](https://drive.google.com/file/d/0B-hWbJ2JQ022a2ctNmluSlFYYVU/view?usp=sharing)
+[Voir la charte graphique](https://drive.google.com/file/d/0B-hWbJ2JQ022a2ctNmluSlFYYVU/view?usp=sharing)
