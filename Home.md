@@ -11,3 +11,5 @@ Tableau de bord est une application visant à aider les personnes novices en per
 [Road Map](https://github.com/fermes-davenir/dashboard/wiki/Road-map)
 
 [Charte Éditoriale](https://github.com/fermes-davenir/dashboard/wiki/Charte-%C3%A9ditoriale)
+
+[Banque d'images](https://github.com/fermes-davenir/dashboard/wiki/Banque-d'images)
