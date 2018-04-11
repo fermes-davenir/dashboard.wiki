@@ -10,10 +10,9 @@ Ainsi notre application minimum viable devrait pouvoir :
 * Donner des astuces sur chaque plante
 * Apporter un outil simple pour visualiser ses cultures
 
-# Plateforme de marque 
+# Plateforme de marque
 
-_Aider les personnes novices en permaculture, en alliant à la fois, organisation, _
-_informations, astuces et conseils._
+_Aider les personnes novices en permaculture, en alliant à la fois, organisation, informations, astuces et conseils._
 
 ## **Vision : Aider les agriculteur à s’organiser dans la permaculture **
 Aujourd’hui, de plus en plus de personnes se tournent vers la permaculture mais, lorsque l’on est pas du métier, il est parfois difficile de se lancer. Ayant cibler un réel manque d’accompagnement pour devenir payculteur, nous avons mis en place une plateforme réunissant le moment de la plantation, le temps de pousse, le moment des récoltes, des informations  sur les fruits et légumes, des astuces pour préparer son terrain sans produit chimique … Toutes ces informations sont nécessaires et doivent être apportées aux nouveaux agriculteurs. Notre projet est donc nécessaire et permettrait un gain de temps important pour ces personnes.
