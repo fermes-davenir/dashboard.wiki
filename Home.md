@@ -1,6 +1,9 @@
 # Projet Tableau de Bord !
-
+FR
 Tableau de bord est une application visant à aider les personnes novices en permaculture, qui allie à la fois, organisation, informations, astuces et conseils. C’est un projet qui s’inscrit dans la transition écologique de notre société actuelle.
+
+EN
+Dashboard is an application to help people new to permaculture, which combines both organization, informations, tips and advice. It is a project which takes part of the ecological transition of our current society.
 
 ## En savoir +
 
