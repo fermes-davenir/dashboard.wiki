@@ -13,6 +13,8 @@ Dashboard is an application to help people new to permaculture, which combines b
 
 [Road Map](https://github.com/fermes-davenir/dashboard/wiki/Road-map)
 
+[Idée de revenu](https://github.com/fermes-davenir/dashboard/wiki/Id%C3%A9es-de-revenus)
+
 [Charte Éditoriale + Charte graphique](https://github.com/fermes-davenir/dashboard/wiki/Charte-%C3%A9ditoriale)
 
 [Banque d'images](https://github.com/fermes-davenir/dashboard/wiki/Banque-d'images)
