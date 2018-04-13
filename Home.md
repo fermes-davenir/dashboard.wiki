@@ -9,7 +9,7 @@ Dashboard is an application to help people new to permaculture, which combines b
 
 [La présentation du projet](https://github.com/fermes-davenir/dashboard/wiki/Pr%C3%A9sentation-du-projet-Tableau-de-Bord)
 
-[Le besoin et la demande + plateforme de marque](https://github.com/fermes-davenir/dashboard/wiki/Pourquoi-avoir-cr%C3%A9%C3%A9-cette-application-%3F-Besoin---demande)
+[Le besoin et la demande + plateforme de marque](https://github.com/fermes-davenir/dashboard/wiki/Besoin,-demande-et-plateforme-de-marque)
 
 [Road Map](https://github.com/fermes-davenir/dashboard/wiki/Road-map)
 
